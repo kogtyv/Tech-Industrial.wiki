@@ -8,8 +8,8 @@ Control:
 6. 0-9 - Inventory slot selection
 Crafts:
 1. Sticks (1 - planks, 0 - empty)
-    0-0-0
-    0-1-0
-    0-0-0
+0-0-0
+0-1-0
+0-0-0
 You will receive 6 sticks.
 
